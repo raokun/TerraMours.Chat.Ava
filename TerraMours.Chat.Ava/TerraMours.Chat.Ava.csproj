@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
     <ApplicationManifest>app.manifest</ApplicationManifest>
@@ -41,7 +41,6 @@
 	<PackageReference Include="Markdown.Avalonia" Version="11.0.2" />
 	<PackageReference Include="Markdown.Avalonia.SyntaxHigh" Version="11.0.2" />
 	<PackageReference Include="Markdown.Avalonia.Tight" Version="11.0.2" />
-	<PackageReference Include="Betalgo.OpenAI" Version="8.4.0" />
 	<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.6" />
 	<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0-preview.6.23329.4">
 		<PrivateAssets>all</PrivateAssets>
